@@ -1,0 +1,3823 @@
+fileFormatVersion: 2
+guid: 0bcadc319bee40544af262cb192ed36c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_0
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 230
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7c93698a7b5217468da84e90cec1f33
+      internalID: 1788273432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_1
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 238
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b71341d42f943164e891a46900956fac
+      internalID: -1616771269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_2
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 242
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4449e6da249b96349a8e8fdf3e44a0cc
+      internalID: -196914616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_3
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 237
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad805224253e192449725fee4eba237f
+      internalID: 1842438176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_4
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 244
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d003a48965d6df8448d1baeb5041c590
+      internalID: 276756622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_5
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 4
+        width: 82
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b1569e0728b5094b9591f8aee561e1d
+      internalID: 834774750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_6
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 236
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6027210915d9914698a73ac1df31f01
+      internalID: -1052174497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_7
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 212
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb1d1295098c3464f8cf81d811964c41
+      internalID: 1431857686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_8
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 211
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9af705659edbd7e41b98c646fb94137c
+      internalID: 914903398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_9
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 211
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f13a00dfb24888c4892e95cc4f79bb70
+      internalID: -1312394828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_10
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 211
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e53aea6895ad7748a2013e4536d5ba8
+      internalID: -1960749648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_11
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 224
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ccb930c819aec9409bcda2c9996feb4
+      internalID: 1030313416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_12
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 227
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caec8f7582205c244a157f9e8fc73fb8
+      internalID: 957938520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_13
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 232
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e67185388249f544894300532a941bf6
+      internalID: 2094281348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_14
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 230
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f49f471dc29619c4cb9264b0756db533
+      internalID: -665224316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_15
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 234
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 970fb09217bbcf84aafcb53d6f594a87
+      internalID: 977092704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_16
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 236
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e501530895c7034cb4044338f4fdcd7
+      internalID: -862684089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_17
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 212
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6dc1a7240495264784db950415bcffe
+      internalID: 806023581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_18
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 212
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1244d3b24428d44f8500af57df0ebe1
+      internalID: 1186988626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_19
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 212
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 737cd72cb474b034a8508c049e0f5919
+      internalID: 1534639339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_20
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 218
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb9f7d9e221b17a4c9682c5c556f8384
+      internalID: 1706787380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_21
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 229
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9ac16da3a4ef364ebff564137c0eb10
+      internalID: 614709253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_22
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 223
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b016251475d16c4f9ea88a4bd380d68
+      internalID: -700941708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_23
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 224
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b58c49c7e81b1d641bc321dfa9778879
+      internalID: -765798170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_24
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 224
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0165d326745147845811d571c404c66a
+      internalID: -1104237158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_25
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 224
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff62f81bdafb67f4a8d0a54d6fc09b57
+      internalID: -154720342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_26
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 210
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b49f56dbc7bcf114795e0dd47846435a
+      internalID: -1994009081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_27
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 213
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83a19cea29944764f9186611da003490
+      internalID: 840947348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_28
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 219
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 445f5324022f61a4c85172db66c8b3b0
+      internalID: 910411086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_29
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 215
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27d3e565200697f45b33defa89777442
+      internalID: -1119224607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_30
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 210
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90fada17656d65a42b3131d03c780eb8
+      internalID: 1661722034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_31
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 211
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3cc8548ad12e6a4683558fd13debcb9
+      internalID: 1281717577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_32
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 217
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7929e96656fa97149b4f4b1672190281
+      internalID: -1913261916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_33
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 216
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4f04c1eb76e8184dbe950d5bfd4ac5f
+      internalID: -355891713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_34
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 206
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e0959eab40ce2d4988cc0a5d2b808d1
+      internalID: 1257675003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_35
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 214
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 377756fcc5bb3ae4fa0f0d65c9f3a3f4
+      internalID: -517479236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_36
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 211
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9988e2cdc967ce846a6639e8f29ecc48
+      internalID: -630744472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_37
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 212
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00f37950348423e498fd9db54e6c4e5e
+      internalID: -2015196814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_38
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 202
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47dd23a5858e4aa4abbb4b99fd6a0287
+      internalID: 972646753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_39
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 206
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c857ef898a541a84f865f8c679fe60f3
+      internalID: 1128221368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_40
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 199
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edb66a166c9f7a544a2b3dee888b9462
+      internalID: -1029978788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_41
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 204
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47448dfd69f3ddc44b79927c1e47cc17
+      internalID: 617529991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_42
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 148
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5778a82f2f679b34eaf9660b7b8ad5aa
+      internalID: 28420802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_43
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 148
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 051a40bcc51790f4b8f62cbbb90195c8
+      internalID: 491663472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_44
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 166
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b91eb108f1499540bce771fb20053e5
+      internalID: -636840325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_45
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 160
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09be0284cd7027847b1c4aeb5ed579de
+      internalID: -1424469558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_46
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 170
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ddf48cfcac665940bd8574ed52cf432
+      internalID: -1511627719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_47
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 178
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fe38e7a064ac9f4f88b2d6070a3b17a
+      internalID: 1617986040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_48
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 166
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfeaa4649095f914f8dfd1f0b29b1f0f
+      internalID: -1702551112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_49
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 174
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1ceb146f19f5c64bbfcd9881e2ff8b2
+      internalID: 1065372189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_50
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 168
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afb5edd3fd514a44280012bc462a1b13
+      internalID: -980674069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_51
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 160
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 418ad633872e4f6409ebb194808fddff
+      internalID: -1551323100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_52
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 173
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3baccde8dde96f54d8334eed18d50740
+      internalID: -219471102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_53
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 179
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f3c58a641ea5dd4eb7acf8667d9b9ba
+      internalID: 2027631589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_54
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 172
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e90485018fe9d74aae5f2ee4473f7ce
+      internalID: 1138648023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_55
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 148
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 451a4ae6b10188647a8c28564c8d0697
+      internalID: -1035507552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_56
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 148
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97081a32b260cb2428254aa0607273e2
+      internalID: -1884048094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_57
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 148
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5e63326bbc89114aa238fce4a10b116
+      internalID: -160022206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_58
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 148
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24a2f36eaf0b9074aa8a73bcf0775798
+      internalID: -1738499827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_59
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 148
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a143d7fd1c1be2a4ab23bdcdfc963c9e
+      internalID: 1856619686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_60
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 154
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e5041d2adfce4141b94c018a999d4a5
+      internalID: -632792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_61
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 163
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c98478ce65cdc054f8a1facf396f6121
+      internalID: -470552118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_62
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 159
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd00062d558abf74797a4b5a44ea6a3c
+      internalID: 1814665025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_63
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 165
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2f55216d1de6344f8e51e930445c463
+      internalID: -1961480582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_64
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 163
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3541b8ff125b7c943bac9bb94e3dc946
+      internalID: 1839069997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_65
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 160
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 479af34612fc45c42a2d18f0a0ba7456
+      internalID: -753150131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_66
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 160
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cba6ce0d62e16f14f9a4058bc7cf027c
+      internalID: 876635877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_67
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 160
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0ad9b4e0d978fd4c96ea75f8965a83a
+      internalID: -795871973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_68
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 146
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0359ecc23a53a74aac101451e4693b2
+      internalID: 1811630183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_69
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 151
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bff8cf4df2b0c540a65ad99e8771b77
+      internalID: 2093017327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_70
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 155
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 954581c7f0882d84e91670127fd2f937
+      internalID: -511518053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_71
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 149
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac418f3addb43e745b7101dfeed79b0c
+      internalID: 618085376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_72
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 153
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe88639a334b0e64487ec25914cf3d96
+      internalID: 1243336325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_73
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 147
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a891602bb2824ec4d952a52cb4a3f03f
+      internalID: 1997527331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_74
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 147
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50c939de797db35429de06435a08511f
+      internalID: 642703609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_75
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 146
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 343fa8a133609f844bc3f064320995cd
+      internalID: -455308909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_76
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 142
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5165b9f1f325d3a4c84b9fe9a4f7561a
+      internalID: -1896178728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_77
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 147
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f79650f923386146be03e24bf6735ae
+      internalID: -1213179852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_78
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 150
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 561c32bc10233f94ab8fe0ba67bb7e7f
+      internalID: 272083620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_79
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 148
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b521b72d921e52e419f66c97bd32e0d7
+      internalID: -413962952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_80
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 142
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d4dcab75f980b847ad575df66f71420
+      internalID: -989503553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_81
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 138
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c18b4571fcb5e1642970a6887223982e
+      internalID: -284661514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_82
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 140
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 326203f6b70e4874f8d90824a03ae07b
+      internalID: -1942322131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_83
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 135
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6b9a8004f79db34284ea15998dbaf4f
+      internalID: -1515761941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_84
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 84
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef853633cf134a849b9a3706ae879673
+      internalID: 995889541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_85
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 84
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46d7cd02ef240c944a3c83ee5822cab4
+      internalID: 902822155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_86
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 84
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0b378f7471652548bd34e1ac3eedeba
+      internalID: 555590028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_87
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 84
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25896b2829f070f48af2236b08954a99
+      internalID: -1969627216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_88
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 102
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf7b916837b6ba7419f455a9065875b1
+      internalID: 72501594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_89
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 96
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 928eb59bc8f6f1243862b0e7628c11f0
+      internalID: -1517560664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_90
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 106
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf8e049a8d929bd4e8427dbc4f6d1e91
+      internalID: 84110070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_91
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 114
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d14963a41753b0b47acf26b86d4c17ec
+      internalID: -891954859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_92
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 102
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91392f35dfca6204abcfa5c934573e1a
+      internalID: 1275727801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_93
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 110
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 637926768be5f254e8b460ba76217d49
+      internalID: -1065700953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_94
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 104
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a0f6343e22c5b64db9c3f747e6917c6
+      internalID: 2084508624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_95
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 96
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20c4a4870220c44409422eb761de5e67
+      internalID: -1537361684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_96
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 109
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb04dcadc2ff340408a22417b94a5673
+      internalID: -1118862228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_97
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 115
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58d8a44d9af12ca4ca7f837b74960ed3
+      internalID: -527271341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_98
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 108
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba00d3c343738c843bc8b28652e908f3
+      internalID: -1470328743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_99
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 84
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0df2b7514b0eef84b8600ee4292b1496
+      internalID: -1122858047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_100
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 84
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0980ab1eca7dc25449a3198b3bc49f53
+      internalID: -767178549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_101
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 84
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b09a145ec34059b4b96e5c4581ab4573
+      internalID: -1600797180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_102
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 90
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6a974e7cfe42464d96369b8987d8799
+      internalID: -2021780230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_103
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 99
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a420341c02c58ce428fd15bccdb6e61e
+      internalID: -1503193532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_104
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 95
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dd31a8738c593b4ab4635fb18d9223c
+      internalID: -1484169755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_105
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 101
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22edc617a17e3694ab6df2e23ce773f5
+      internalID: 23369489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_106
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 99
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54d4731ffbb450140b45f5e7630cd200
+      internalID: -1451922648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_107
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 96
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 362a400ff5bcc2546a3a14fc3777dc86
+      internalID: 244876725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_108
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 96
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a40486eab4dbf7041a4c11c68c4ccac7
+      internalID: -828523764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_109
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 96
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77095f78f31c77d4d95101b5665fa64e
+      internalID: 988108419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_110
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 82
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbb7570353156b04ca0c1ecf29028a63
+      internalID: 350143143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_111
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 87
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5f74f89dd156de41aecd4d3c84dcb73
+      internalID: -813692995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_112
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 91
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38efbade85f04e446a59c0bfe4fb817b
+      internalID: 857688479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_113
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 85
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d0256f9142811f4f9f0fcc9048a4696
+      internalID: 1813172442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_114
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 89
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a28b97d96ac80f49becbb0edad94c5a
+      internalID: 1137910285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_115
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 83
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f4b77ff796858343be0548f191cbc06
+      internalID: -1752957895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_116
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 83
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eec350da6b9254e4993c3d5f542e171f
+      internalID: 1743483808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_117
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 82
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2a538d658015be4ea712ae860f2fc76
+      internalID: 1143305027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_118
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 78
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d3d9e5dc3ba6ac45978147c148a9230
+      internalID: 884145890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_119
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 83
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39d7c92c3b952a040bc297dfbc1048f6
+      internalID: 357866559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_120
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 86
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c09b67b089cd78043881f1c67548cf55
+      internalID: -145760100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_121
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 84
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b241a72f9908d84f95dddc60fec7dc3
+      internalID: -1702780859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_122
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 78
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1ff41e0321abd04dac6c3a3fbe6e30d
+      internalID: -591265181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_123
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 74
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a01a3d2fbaece844f90e0bec7fbfb315
+      internalID: 1738514293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_124
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 76
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a114798dc718fc45ace82d448c2c867
+      internalID: -1823239964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_125
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 71
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 391f6db3b2ccc7e43bd0eddc8c473caa
+      internalID: -1775282597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_126
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 38
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79c50d9c1fbe3fc47ae76efe1db4d8f0
+      internalID: 1812243040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_127
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 46
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e60d11dfb78bd724da40e9adef921235
+      internalID: 2017937706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_128
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 50
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d022282f7617ab84bbe5d1afbfb9b218
+      internalID: -252513390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_129
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 45
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5506179bb0b6ff48ae537c94e03c843
+      internalID: 1223826499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_130
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 52
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 190358e4be098a142977c4015a9f5f3b
+      internalID: 1515233689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_131
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 49
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f388989266f9c7428a666cdfc044bd0
+      internalID: 500063934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_132
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 20
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae9a5b1ee85537c4bb49011085bf9a3b
+      internalID: 2134415043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_133
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 20
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27e42446afed08d4fba615f60487384c
+      internalID: 1009701187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_134
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 20
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed8d1bcda7625eb4c93ddcd3d7d2a6f4
+      internalID: -1946686931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_135
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 20
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5421eb538f9a2ac428041ad6ebae5734
+      internalID: 750670405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_136
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 32
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 025e21bf0132aee4d96201f3dd00da90
+      internalID: -989292332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_137
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 35
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b20de8b5a0864f48873fb849e121be5
+      internalID: 773878721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_138
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 40
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28412e78b6b5bac4b94c96670a17a720
+      internalID: 1631376462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_139
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 38
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2229f12358e21304898c94e0d99f9b08
+      internalID: 2138078770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_140
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 42
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eff67e3f7bf6e9c49ac443a5f8dbd244
+      internalID: -854498005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_141
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 44
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4e95493f9c1f5241b14126976004215
+      internalID: -661163932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_142
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 20
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d836ee006717505468ad78a2269c6948
+      internalID: -1849453645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_143
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 20
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37fff34533e055340900ac42aec9fc60
+      internalID: 509153886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_144
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 20
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af04d1cc7aac90747a95165d90d3da43
+      internalID: 740299447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_145
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 26
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c70490550dd2e74892f4f51f93e8942
+      internalID: -1301451305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_146
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37ea1e46674c778419951aa2cbf42b16
+      internalID: 841993776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_147
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 31
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40c0da636143f4a41a48cdbe37b2ca78
+      internalID: -1453740884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_148
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 35
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd85933396d8bb14ca4fb559d8a14572
+      internalID: 1032850561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_149
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 32
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f985eecd1919f454db9b0804e2efda41
+      internalID: 688716757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_150
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 32
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7686adb5d74e5084996930749ff06170
+      internalID: 1017170386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_151
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 32
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80cf9f0fcdecc744885b61a2eae7158d
+      internalID: 1848570898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_152
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 18
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c315ec68b548bda47a1724e4bde4f81c
+      internalID: 1105698823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_153
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 21
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a93cd6b01cfb84d4d94afc80e6e5dc29
+      internalID: -1156393076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_154
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 27
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae2a74beb4fdea64a8c418fa819b2c50
+      internalID: 1475662475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_155
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 23
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59780bf5c362d7c4098046428e3372d8
+      internalID: -2130242323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_156
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 18
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9a625a959487fc4193733f165b5db48
+      internalID: -1868093320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_157
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 19
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3f8d9b420a3cb74ca3f7313710f950e
+      internalID: 912022597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_158
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 25
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 475cf68253b5998409c0aa06aa9f24e9
+      internalID: -449892349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_159
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 24
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6118aaebe88b6a54eaf2134c4148fe6a
+      internalID: 1507290866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_160
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 14
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bb7c4a61b220894e9b7b7c988297631
+      internalID: -1606297167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_161
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 22
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 697f1570e7caef748a52fc474fe270b5
+      internalID: 857926620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_162
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 19
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b8fae3da3ff89d409b0b8f003c9c827
+      internalID: -1965866672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_163
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 20
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec53736532b39ae4c87b209a20807074
+      internalID: 1202796859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_164
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 10
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80591be55f7c96044b440d1911bf092c
+      internalID: 414380536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_165
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 14
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0528e1cff9a701946ab2c5cb6eb7e921
+      internalID: 642456903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_166
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 7
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 925de72bb05f4924191d40cf29f72a41
+      internalID: 692222649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampires1_Death_without_shadow_167
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 12
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 241eb2a8175f72a4abb4569203aa4f66
+      internalID: -1356663391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Vampires1_Death_without_shadow_0: 1788273432
+      Vampires1_Death_without_shadow_1: -1616771269
+      Vampires1_Death_without_shadow_10: -1960749648
+      Vampires1_Death_without_shadow_100: -767178549
+      Vampires1_Death_without_shadow_101: -1600797180
+      Vampires1_Death_without_shadow_102: -2021780230
+      Vampires1_Death_without_shadow_103: -1503193532
+      Vampires1_Death_without_shadow_104: -1484169755
+      Vampires1_Death_without_shadow_105: 23369489
+      Vampires1_Death_without_shadow_106: -1451922648
+      Vampires1_Death_without_shadow_107: 244876725
+      Vampires1_Death_without_shadow_108: -828523764
+      Vampires1_Death_without_shadow_109: 988108419
+      Vampires1_Death_without_shadow_11: 1030313416
+      Vampires1_Death_without_shadow_110: 350143143
+      Vampires1_Death_without_shadow_111: -813692995
+      Vampires1_Death_without_shadow_112: 857688479
+      Vampires1_Death_without_shadow_113: 1813172442
+      Vampires1_Death_without_shadow_114: 1137910285
+      Vampires1_Death_without_shadow_115: -1752957895
+      Vampires1_Death_without_shadow_116: 1743483808
+      Vampires1_Death_without_shadow_117: 1143305027
+      Vampires1_Death_without_shadow_118: 884145890
+      Vampires1_Death_without_shadow_119: 357866559
+      Vampires1_Death_without_shadow_12: 957938520
+      Vampires1_Death_without_shadow_120: -145760100
+      Vampires1_Death_without_shadow_121: -1702780859
+      Vampires1_Death_without_shadow_122: -591265181
+      Vampires1_Death_without_shadow_123: 1738514293
+      Vampires1_Death_without_shadow_124: -1823239964
+      Vampires1_Death_without_shadow_125: -1775282597
+      Vampires1_Death_without_shadow_126: 1812243040
+      Vampires1_Death_without_shadow_127: 2017937706
+      Vampires1_Death_without_shadow_128: -252513390
+      Vampires1_Death_without_shadow_129: 1223826499
+      Vampires1_Death_without_shadow_13: 2094281348
+      Vampires1_Death_without_shadow_130: 1515233689
+      Vampires1_Death_without_shadow_131: 500063934
+      Vampires1_Death_without_shadow_132: 2134415043
+      Vampires1_Death_without_shadow_133: 1009701187
+      Vampires1_Death_without_shadow_134: -1946686931
+      Vampires1_Death_without_shadow_135: 750670405
+      Vampires1_Death_without_shadow_136: -989292332
+      Vampires1_Death_without_shadow_137: 773878721
+      Vampires1_Death_without_shadow_138: 1631376462
+      Vampires1_Death_without_shadow_139: 2138078770
+      Vampires1_Death_without_shadow_14: -665224316
+      Vampires1_Death_without_shadow_140: -854498005
+      Vampires1_Death_without_shadow_141: -661163932
+      Vampires1_Death_without_shadow_142: -1849453645
+      Vampires1_Death_without_shadow_143: 509153886
+      Vampires1_Death_without_shadow_144: 740299447
+      Vampires1_Death_without_shadow_145: -1301451305
+      Vampires1_Death_without_shadow_146: 841993776
+      Vampires1_Death_without_shadow_147: -1453740884
+      Vampires1_Death_without_shadow_148: 1032850561
+      Vampires1_Death_without_shadow_149: 688716757
+      Vampires1_Death_without_shadow_15: 977092704
+      Vampires1_Death_without_shadow_150: 1017170386
+      Vampires1_Death_without_shadow_151: 1848570898
+      Vampires1_Death_without_shadow_152: 1105698823
+      Vampires1_Death_without_shadow_153: -1156393076
+      Vampires1_Death_without_shadow_154: 1475662475
+      Vampires1_Death_without_shadow_155: -2130242323
+      Vampires1_Death_without_shadow_156: -1868093320
+      Vampires1_Death_without_shadow_157: 912022597
+      Vampires1_Death_without_shadow_158: -449892349
+      Vampires1_Death_without_shadow_159: 1507290866
+      Vampires1_Death_without_shadow_16: -862684089
+      Vampires1_Death_without_shadow_160: -1606297167
+      Vampires1_Death_without_shadow_161: 857926620
+      Vampires1_Death_without_shadow_162: -1965866672
+      Vampires1_Death_without_shadow_163: 1202796859
+      Vampires1_Death_without_shadow_164: 414380536
+      Vampires1_Death_without_shadow_165: 642456903
+      Vampires1_Death_without_shadow_166: 692222649
+      Vampires1_Death_without_shadow_167: -1356663391
+      Vampires1_Death_without_shadow_17: 806023581
+      Vampires1_Death_without_shadow_18: 1186988626
+      Vampires1_Death_without_shadow_19: 1534639339
+      Vampires1_Death_without_shadow_2: -196914616
+      Vampires1_Death_without_shadow_20: 1706787380
+      Vampires1_Death_without_shadow_21: 614709253
+      Vampires1_Death_without_shadow_22: -700941708
+      Vampires1_Death_without_shadow_23: -765798170
+      Vampires1_Death_without_shadow_24: -1104237158
+      Vampires1_Death_without_shadow_25: -154720342
+      Vampires1_Death_without_shadow_26: -1994009081
+      Vampires1_Death_without_shadow_27: 840947348
+      Vampires1_Death_without_shadow_28: 910411086
+      Vampires1_Death_without_shadow_29: -1119224607
+      Vampires1_Death_without_shadow_3: 1842438176
+      Vampires1_Death_without_shadow_30: 1661722034
+      Vampires1_Death_without_shadow_31: 1281717577
+      Vampires1_Death_without_shadow_32: -1913261916
+      Vampires1_Death_without_shadow_33: -355891713
+      Vampires1_Death_without_shadow_34: 1257675003
+      Vampires1_Death_without_shadow_35: -517479236
+      Vampires1_Death_without_shadow_36: -630744472
+      Vampires1_Death_without_shadow_37: -2015196814
+      Vampires1_Death_without_shadow_38: 972646753
+      Vampires1_Death_without_shadow_39: 1128221368
+      Vampires1_Death_without_shadow_4: 276756622
+      Vampires1_Death_without_shadow_40: -1029978788
+      Vampires1_Death_without_shadow_41: 617529991
+      Vampires1_Death_without_shadow_42: 28420802
+      Vampires1_Death_without_shadow_43: 491663472
+      Vampires1_Death_without_shadow_44: -636840325
+      Vampires1_Death_without_shadow_45: -1424469558
+      Vampires1_Death_without_shadow_46: -1511627719
+      Vampires1_Death_without_shadow_47: 1617986040
+      Vampires1_Death_without_shadow_48: -1702551112
+      Vampires1_Death_without_shadow_49: 1065372189
+      Vampires1_Death_without_shadow_5: 834774750
+      Vampires1_Death_without_shadow_50: -980674069
+      Vampires1_Death_without_shadow_51: -1551323100
+      Vampires1_Death_without_shadow_52: -219471102
+      Vampires1_Death_without_shadow_53: 2027631589
+      Vampires1_Death_without_shadow_54: 1138648023
+      Vampires1_Death_without_shadow_55: -1035507552
+      Vampires1_Death_without_shadow_56: -1884048094
+      Vampires1_Death_without_shadow_57: -160022206
+      Vampires1_Death_without_shadow_58: -1738499827
+      Vampires1_Death_without_shadow_59: 1856619686
+      Vampires1_Death_without_shadow_6: -1052174497
+      Vampires1_Death_without_shadow_60: -632792
+      Vampires1_Death_without_shadow_61: -470552118
+      Vampires1_Death_without_shadow_62: 1814665025
+      Vampires1_Death_without_shadow_63: -1961480582
+      Vampires1_Death_without_shadow_64: 1839069997
+      Vampires1_Death_without_shadow_65: -753150131
+      Vampires1_Death_without_shadow_66: 876635877
+      Vampires1_Death_without_shadow_67: -795871973
+      Vampires1_Death_without_shadow_68: 1811630183
+      Vampires1_Death_without_shadow_69: 2093017327
+      Vampires1_Death_without_shadow_7: 1431857686
+      Vampires1_Death_without_shadow_70: -511518053
+      Vampires1_Death_without_shadow_71: 618085376
+      Vampires1_Death_without_shadow_72: 1243336325
+      Vampires1_Death_without_shadow_73: 1997527331
+      Vampires1_Death_without_shadow_74: 642703609
+      Vampires1_Death_without_shadow_75: -455308909
+      Vampires1_Death_without_shadow_76: -1896178728
+      Vampires1_Death_without_shadow_77: -1213179852
+      Vampires1_Death_without_shadow_78: 272083620
+      Vampires1_Death_without_shadow_79: -413962952
+      Vampires1_Death_without_shadow_8: 914903398
+      Vampires1_Death_without_shadow_80: -989503553
+      Vampires1_Death_without_shadow_81: -284661514
+      Vampires1_Death_without_shadow_82: -1942322131
+      Vampires1_Death_without_shadow_83: -1515761941
+      Vampires1_Death_without_shadow_84: 995889541
+      Vampires1_Death_without_shadow_85: 902822155
+      Vampires1_Death_without_shadow_86: 555590028
+      Vampires1_Death_without_shadow_87: -1969627216
+      Vampires1_Death_without_shadow_88: 72501594
+      Vampires1_Death_without_shadow_89: -1517560664
+      Vampires1_Death_without_shadow_9: -1312394828
+      Vampires1_Death_without_shadow_90: 84110070
+      Vampires1_Death_without_shadow_91: -891954859
+      Vampires1_Death_without_shadow_92: 1275727801
+      Vampires1_Death_without_shadow_93: -1065700953
+      Vampires1_Death_without_shadow_94: 2084508624
+      Vampires1_Death_without_shadow_95: -1537361684
+      Vampires1_Death_without_shadow_96: -1118862228
+      Vampires1_Death_without_shadow_97: -527271341
+      Vampires1_Death_without_shadow_98: -1470328743
+      Vampires1_Death_without_shadow_99: -1122858047
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

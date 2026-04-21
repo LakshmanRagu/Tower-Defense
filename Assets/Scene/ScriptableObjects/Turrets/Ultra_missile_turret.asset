@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a80b09aab65eb548a34261519b07bcd, type: 3}
+  m_Name: Ultra_missile_turret
+  m_EditorClassIdentifier: 
+  TurretPrefab: {fileID: 5385486699357078412, guid: 407d1b37afb24c44f96aafe5d37aa059, type: 3}
+  TurretShopCost: 10
+  TurretShopSprite: {fileID: -116192574, guid: 610bda5bba879494d94cc750cf7c2fb2, type: 3}

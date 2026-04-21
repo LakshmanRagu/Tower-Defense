@@ -1,0 +1,3207 @@
+fileFormatVersion: 2
+guid: b99652624b1cee048947f0861c8bf821
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 207
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c75998df69289524cadb4e5913dd1b42
+      internalID: 1168283543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_1
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 206
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4379d30824394354c9e64a6e002ad44a
+      internalID: 1895499146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_2
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 207
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7791d91f4d5868c438b318e080ee2358
+      internalID: 973274264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_3
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 223
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9803f84ddda7584caafb252b2b2e9ad
+      internalID: 1458070966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_4
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 217
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec22d1d9779fbe348af2f2fdb62f9365
+      internalID: -517702390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_5
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 229
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d751f31562980740899f609e3ac262f
+      internalID: -64288051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_6
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 224
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42097c9a9fbf02d49b79e3b10027aa39
+      internalID: 1613728176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_7
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 223
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a333c4f9fd0bf642b7c6d1aed23714d
+      internalID: 2089262817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_8
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 220
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7634376ad1e1d6f41b572ec52c9b1cf9
+      internalID: 2044726289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_9
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 213
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b71c694bafd5bdd4c89be7921b933393
+      internalID: 1890169624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_10
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 219
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df5b68a4b2321044f9bd78ce1319bf1d
+      internalID: 1670224352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_11
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 218
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 559eb3f294cd23a42933899daf22a9a0
+      internalID: 281763800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_12
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 209
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 546989a7b0aac7749bf8662048dd4eb8
+      internalID: -2044346885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_13
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 207
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfe4020b1538ed9458e834117883cb5a
+      internalID: -196722192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_14
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 205
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb7d58b7728bb674c940551f34cd7364
+      internalID: 662675668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_15
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 214
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daad3362e60d9d346a941568c19bace2
+      internalID: -1993659227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_16
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 217
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f811936ba92bba94199c4ffbf77a5ec3
+      internalID: -238730245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_17
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 218
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6385a9e80a895c64d9affa6e2762516b
+      internalID: 1839798957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_18
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 204
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4534cd16adf36654a945b6016b0f4330
+      internalID: -12698534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_19
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 210
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 353eb19f959a9ad44afd08177ba5f85c
+      internalID: 735778493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_20
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 212
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f7eaf27489e1e94a977430b5de128a4
+      internalID: 1608692646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_21
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 210
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 329830967344f0f4aad8b3e56d40e7af
+      internalID: -1699945084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_22
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 210
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fe52f0d7fcbcc44b96900e36e9eacea
+      internalID: -47628061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_23
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 204
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cab9f248b9b96e44b8b19d861b824808
+      internalID: 2070463873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_24
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 213
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 126af6ef6de9ac54db5c75cef2ea677d
+      internalID: -659977035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_25
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 213
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4110fad65e5923840acd038e32383e41
+      internalID: -1100221622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_26
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 208
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f19a35aab10ccaa4ba08c2592a482683
+      internalID: -1787259963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_27
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 204
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6500f21726a144b438565b282936e6c4
+      internalID: -449475247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_28
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 205
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff99c8aa9d9dd424885c2c79d55a52c0
+      internalID: 534905727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_29
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 204
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a751fba368a2b3349939476c66af1241
+      internalID: -758347905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_30
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 204
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed73d60f404a3af4d9086ecf324a433b
+      internalID: -165861960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_31
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 204
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ea08050a7454de4e90df0f1a3c0317b
+      internalID: -1464576708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_32
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 204
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70d881db9c2a4cf4bbad7c6894d28b2f
+      internalID: -921265452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_33
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 204
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cbbe5f58b3637844a1ca9fd08269aa3
+      internalID: 1405822180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_34
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 143
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3f4fe7457464b441bd858226b2c003c
+      internalID: 795249797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_35
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 142
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fae6de5d1ebce844ad0d3f2aa090695
+      internalID: 1649617112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_36
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 143
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fbf82260c94aef49adab1fb507592a0
+      internalID: 1002647477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_37
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 159
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8459a53450f420c46a896e6151623a2d
+      internalID: -628769866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_38
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 153
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5f68d9930f656b4bb5cc56058edfde3
+      internalID: -1817824137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_39
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 165
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13cf8c5d26b572a489de5c4461d68e91
+      internalID: 1546168601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_40
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 160
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ea7f995cb0878e47b7f5a2da6f99f7e
+      internalID: 1478233616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_41
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 159
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a652bb86025c45439fe65604f88e3e2
+      internalID: -848937877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_42
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 156
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a562fe5541d2a4b4c9aa4b4073f54290
+      internalID: -778945763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_43
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 149
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee071bf8eda69b5459378df2f7af2410
+      internalID: 1359370598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_44
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 155
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc094f06504edff41ae32714f3db566b
+      internalID: -275472328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_45
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 154
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e65429b382c2b049b24af773a77cd4f
+      internalID: 1705096777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_46
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 145
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d776df2766b732f42a15b70fe24a879f
+      internalID: 1700376307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_47
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 143
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9937861d9fef10448ed16f014b42bf1
+      internalID: 1506974343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_48
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 141
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af8433a91e3188b49bc2ef6205dab63f
+      internalID: -1985784602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_49
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 150
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8a259bace23e1942996f8a5bef7b64c
+      internalID: -38265237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_50
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 153
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c771cab761ff5946951636011a460ab
+      internalID: -126548427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_51
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 154
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb2904de038cff740bf4c484069b9f93
+      internalID: 1167324524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_52
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 140
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ef6addbdef976942ac40508f5e51692
+      internalID: 76135978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_53
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 146
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d3f37a428ad5594989062cf7053be69
+      internalID: 443331576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_54
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 148
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad4f9eb8ae07da04eae3e72e7de232a7
+      internalID: 256601449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_55
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 146
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dafd3e97abb4c644b9c16e15fa527221
+      internalID: -2103971725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_56
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 146
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8a1141b351e19045ad344b03c8d6cbf
+      internalID: 1469421815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_57
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 140
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5a15666eb49bc040a30640e59db8b7e
+      internalID: 497976151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_58
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 149
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a931c9f86a1a07499703911d74a6799
+      internalID: -145370346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_59
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 149
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66e674053ea785145adbee7c3dd4665d
+      internalID: 454354447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_60
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 144
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38ee57f87fadd224c90ced5bd998c6a9
+      internalID: -1553852927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_61
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 140
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c19b9fef8d35be41b5971014badded6
+      internalID: -2036386449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_62
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 141
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a56fee54a47bd534f8440d9c5c9c61c9
+      internalID: 482042190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_63
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 140
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a7ce6cf6b1e8d3469658157ae27c195
+      internalID: 2035825349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_64
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 140
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c312da3497e0b743b29055869dc19ab
+      internalID: 1790442540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_65
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 140
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbbd315fc7c0173418ca561de4413a38
+      internalID: 175879219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_66
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 140
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 904fcdad7ccf74f4da523369b6b82092
+      internalID: 1487534096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_67
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 140
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3e2e9a085d95294cbeb0198cb9c0a50
+      internalID: -499357778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_68
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 81
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efffebe08045dff4fae8f0bc7c531ce1
+      internalID: -782918622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_69
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 79
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d8a655dfb77c5e478975b8155bb57c9
+      internalID: -1465568120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_70
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 79
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b70ce5c9ab4ad5d43b5687e1034d0c43
+      internalID: 1711745274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_71
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 90
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b746e444caaea5c4abe45277d646bac4
+      internalID: -662153084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_72
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 93
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfee1d3c503fa7841943858459c743a6
+      internalID: -669133294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_73
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 100
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6efe6398a70cea42abfb75d239e1ef7
+      internalID: 236213755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_74
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 97
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed71902320e165f409e0212a8cfe2c64
+      internalID: 1464152668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_75
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 85
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8a0eeec3f7dc6e4fa18716e4ed16ea4
+      internalID: 998219901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_76
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 86
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4841c0acafd86f84c98f3f8adc752e4f
+      internalID: -1441689937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_77
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 88
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db4cc4136294dc7468ed87e9d6265050
+      internalID: 948361052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_78
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 90
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6eb5404ddb8d010439c74b3891a5a3a1
+      internalID: -2135819379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_79
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 90
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a806255f0f7aea24e8115f585bebce56
+      internalID: 1832324673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_80
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 85
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c399567af1b375b4d88199f0d8a41861
+      internalID: -559087809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_81
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 91
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7252af5280e28247b635bd04c307601
+      internalID: 91038943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_82
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 86
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9f054ad167c3ec4b8862cb28d81c1b3
+      internalID: 1139019599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_83
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 86
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 104c0d0605861b14882d20cf579c31a8
+      internalID: -1968796280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_84
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 83
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 802d5037c81eeab4a9578737a6d44c38
+      internalID: -1083951140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_85
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 83
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffc3bea20eb58d749bf5007b88a449b3
+      internalID: -1767959938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_86
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 82
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fecd87015458ddb4babc22702228bb98
+      internalID: -1886818845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_87
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 81
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07b2f60cb2f2c894fbe2f4894fa5c373
+      internalID: -1584764268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_88
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 79
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4daac234c2160b4a926eea8efc60a03
+      internalID: 2040657978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_89
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 84
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07af1848650897244ac49f2263a060fc
+      internalID: -1210661708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_90
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 85
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09ba0529256ca3845bec9ef70940d965
+      internalID: 327824627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_91
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 78
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a4fdfad6bc5c8f40abf011427a7aed3
+      internalID: 1553022816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_92
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 77
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9b99ea9d575a244cb812e927175361b
+      internalID: -1216536711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_93
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 76
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fb7369dfabc3654aa8c22f323c501c8
+      internalID: -1514674243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_94
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 81
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49419e1377f7e344d95555491362b339
+      internalID: -189366285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_95
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 75
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72e9284384504cb43bdf8b0998bc6471
+      internalID: 518709981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_96
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 75
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33de07af7a8bca34b8d211987e27755e
+      internalID: -2119760552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_97
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 81
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74a32bf7505537d44823adb85019ae96
+      internalID: -1160864481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_98
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 81
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ff85d2facda37847b0cfeafad3ad731
+      internalID: 110125101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_99
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 79
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 935848cf636bc604aaaa8776f25cb874
+      internalID: 1564026070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_100
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 79
+        width: 9
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31367c8a35699874cba70b19c7b0631e
+      internalID: 976661300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_101
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 76
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9d4425ae6acdee429ad5711dc8afcb3
+      internalID: -1761668021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_102
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 76
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fd9825d340488943bec4aa4638e0b62
+      internalID: 1464235219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_103
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 76
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87436a6f972613a4f97d532f9075293b
+      internalID: -961102013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_104
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 17
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cdc5395fe45b234ab6823d243c372f2
+      internalID: -955572037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_105
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 15
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4de9398aff1c3eb47935d509970bc271
+      internalID: -771661647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_106
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 15
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a444f341b41a834eb431cf51aec473f
+      internalID: -98403721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_107
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 29
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9a8145edadec174196cf32401d510de
+      internalID: 899117711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_108
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 26
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f89291edaddcf14fb6fff89b5755c0b
+      internalID: -887091729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_109
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 36
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 293aebcedd3cfdd498604298114e2794
+      internalID: 1466089803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_110
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 33
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d4ad2b0e4463084590a215d5fbe1478
+      internalID: 1155973691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_111
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 21
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 202579a23c6f95f4e9fe780a4054a086
+      internalID: 1068920027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_112
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 26
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30e2a04294a459d4f857ff49c694dc0c
+      internalID: 1216075817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_113
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 24
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8074e8527b7b9624fa344b314fcb82ab
+      internalID: -949215560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_114
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 22
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8eeece894b09cd4dab7370d177b86f0
+      internalID: -1508042990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_115
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 21
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c7fc1d5b5b588648969bb11546b5cb9
+      internalID: 2058772107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_116
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 26
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b5a6ecffe0c10e4783d7c75ba94c52d
+      internalID: 81106551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_117
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 22
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd797cbe33294dd46a165dcbb284d60a
+      internalID: -1931763814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_118
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 27
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 643d14f2f915c53428548ebfaf680666
+      internalID: -2124480471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_119
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 22
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c401a3c0110d34b488e778448d41f345
+      internalID: 1489572533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_120
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 18
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 664fb653935450a49b17aa5657790fa3
+      internalID: -2012673633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_121
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 19
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6edf96eb920c0f04c827f17c9650d44c
+      internalID: 2045132802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_122
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 19
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80593e33c81562344ab7ed2433c3ea13
+      internalID: 748151875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_123
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 15
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06a81492e4fbcfb4cad95c2163204475
+      internalID: -930844156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_124
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 17
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06dd9c40feee6114ca7c1d5a16c4357f
+      internalID: 1105755074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_125
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 14
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14ae3f05a887d584ba0deff121c53ef1
+      internalID: 1945164002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_126
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 21
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c70ac449d57b96b46b418da9804d3be7
+      internalID: -327148185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_127
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 20
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fac554d894bb5be479559a99ab3ba413
+      internalID: 1359130379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_128
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 12
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e99eb282b73b8c4d9d0d2bf1ca76067
+      internalID: -2005061193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_129
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 13
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec339dec7eaf4534ebd9c33498092b31
+      internalID: 2137306638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_130
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 17
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9821c22da12c9f543b37c47e521e81d9
+      internalID: 924684149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_131
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 11
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecd998679a77f8d42a47a81d812b8cb0
+      internalID: 616039717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_132
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 11
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0241710582ccb842ad1fb8daaef6930
+      internalID: -409586900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_133
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 17
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02e7514eb81bd4c4187ef04d2afbe9a5
+      internalID: -1978790412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_134
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 17
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b4a9651002cabb44a31c4e648785b1c
+      internalID: 1606015047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_135
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 15
+        width: 9
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fb2624c871bcae45a43d3e412f8f520
+      internalID: -1304999219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_136
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 15
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e5c0ec0ba629b04f89a98350d237854
+      internalID: -2138027003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_137
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 12
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b84ade0eb7b137b44b5116bcae0f76f4
+      internalID: 530335098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_138
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 12
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2355d6c4d8ede8b4ebc920e33ddfa525
+      internalID: 359991154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plant1_Death_without_shadow_139
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 12
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92fe6f185fa299f418710b4405342ac7
+      internalID: 866813501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Plant1_Death_without_shadow_0: 1168283543
+      Plant1_Death_without_shadow_1: 1895499146
+      Plant1_Death_without_shadow_10: 1670224352
+      Plant1_Death_without_shadow_100: 976661300
+      Plant1_Death_without_shadow_101: -1761668021
+      Plant1_Death_without_shadow_102: 1464235219
+      Plant1_Death_without_shadow_103: -961102013
+      Plant1_Death_without_shadow_104: -955572037
+      Plant1_Death_without_shadow_105: -771661647
+      Plant1_Death_without_shadow_106: -98403721
+      Plant1_Death_without_shadow_107: 899117711
+      Plant1_Death_without_shadow_108: -887091729
+      Plant1_Death_without_shadow_109: 1466089803
+      Plant1_Death_without_shadow_11: 281763800
+      Plant1_Death_without_shadow_110: 1155973691
+      Plant1_Death_without_shadow_111: 1068920027
+      Plant1_Death_without_shadow_112: 1216075817
+      Plant1_Death_without_shadow_113: -949215560
+      Plant1_Death_without_shadow_114: -1508042990
+      Plant1_Death_without_shadow_115: 2058772107
+      Plant1_Death_without_shadow_116: 81106551
+      Plant1_Death_without_shadow_117: -1931763814
+      Plant1_Death_without_shadow_118: -2124480471
+      Plant1_Death_without_shadow_119: 1489572533
+      Plant1_Death_without_shadow_12: -2044346885
+      Plant1_Death_without_shadow_120: -2012673633
+      Plant1_Death_without_shadow_121: 2045132802
+      Plant1_Death_without_shadow_122: 748151875
+      Plant1_Death_without_shadow_123: -930844156
+      Plant1_Death_without_shadow_124: 1105755074
+      Plant1_Death_without_shadow_125: 1945164002
+      Plant1_Death_without_shadow_126: -327148185
+      Plant1_Death_without_shadow_127: 1359130379
+      Plant1_Death_without_shadow_128: -2005061193
+      Plant1_Death_without_shadow_129: 2137306638
+      Plant1_Death_without_shadow_13: -196722192
+      Plant1_Death_without_shadow_130: 924684149
+      Plant1_Death_without_shadow_131: 616039717
+      Plant1_Death_without_shadow_132: -409586900
+      Plant1_Death_without_shadow_133: -1978790412
+      Plant1_Death_without_shadow_134: 1606015047
+      Plant1_Death_without_shadow_135: -1304999219
+      Plant1_Death_without_shadow_136: -2138027003
+      Plant1_Death_without_shadow_137: 530335098
+      Plant1_Death_without_shadow_138: 359991154
+      Plant1_Death_without_shadow_139: 866813501
+      Plant1_Death_without_shadow_14: 662675668
+      Plant1_Death_without_shadow_15: -1993659227
+      Plant1_Death_without_shadow_16: -238730245
+      Plant1_Death_without_shadow_17: 1839798957
+      Plant1_Death_without_shadow_18: -12698534
+      Plant1_Death_without_shadow_19: 735778493
+      Plant1_Death_without_shadow_2: 973274264
+      Plant1_Death_without_shadow_20: 1608692646
+      Plant1_Death_without_shadow_21: -1699945084
+      Plant1_Death_without_shadow_22: -47628061
+      Plant1_Death_without_shadow_23: 2070463873
+      Plant1_Death_without_shadow_24: -659977035
+      Plant1_Death_without_shadow_25: -1100221622
+      Plant1_Death_without_shadow_26: -1787259963
+      Plant1_Death_without_shadow_27: -449475247
+      Plant1_Death_without_shadow_28: 534905727
+      Plant1_Death_without_shadow_29: -758347905
+      Plant1_Death_without_shadow_3: 1458070966
+      Plant1_Death_without_shadow_30: -165861960
+      Plant1_Death_without_shadow_31: -1464576708
+      Plant1_Death_without_shadow_32: -921265452
+      Plant1_Death_without_shadow_33: 1405822180
+      Plant1_Death_without_shadow_34: 795249797
+      Plant1_Death_without_shadow_35: 1649617112
+      Plant1_Death_without_shadow_36: 1002647477
+      Plant1_Death_without_shadow_37: -628769866
+      Plant1_Death_without_shadow_38: -1817824137
+      Plant1_Death_without_shadow_39: 1546168601
+      Plant1_Death_without_shadow_4: -517702390
+      Plant1_Death_without_shadow_40: 1478233616
+      Plant1_Death_without_shadow_41: -848937877
+      Plant1_Death_without_shadow_42: -778945763
+      Plant1_Death_without_shadow_43: 1359370598
+      Plant1_Death_without_shadow_44: -275472328
+      Plant1_Death_without_shadow_45: 1705096777
+      Plant1_Death_without_shadow_46: 1700376307
+      Plant1_Death_without_shadow_47: 1506974343
+      Plant1_Death_without_shadow_48: -1985784602
+      Plant1_Death_without_shadow_49: -38265237
+      Plant1_Death_without_shadow_5: -64288051
+      Plant1_Death_without_shadow_50: -126548427
+      Plant1_Death_without_shadow_51: 1167324524
+      Plant1_Death_without_shadow_52: 76135978
+      Plant1_Death_without_shadow_53: 443331576
+      Plant1_Death_without_shadow_54: 256601449
+      Plant1_Death_without_shadow_55: -2103971725
+      Plant1_Death_without_shadow_56: 1469421815
+      Plant1_Death_without_shadow_57: 497976151
+      Plant1_Death_without_shadow_58: -145370346
+      Plant1_Death_without_shadow_59: 454354447
+      Plant1_Death_without_shadow_6: 1613728176
+      Plant1_Death_without_shadow_60: -1553852927
+      Plant1_Death_without_shadow_61: -2036386449
+      Plant1_Death_without_shadow_62: 482042190
+      Plant1_Death_without_shadow_63: 2035825349
+      Plant1_Death_without_shadow_64: 1790442540
+      Plant1_Death_without_shadow_65: 175879219
+      Plant1_Death_without_shadow_66: 1487534096
+      Plant1_Death_without_shadow_67: -499357778
+      Plant1_Death_without_shadow_68: -782918622
+      Plant1_Death_without_shadow_69: -1465568120
+      Plant1_Death_without_shadow_7: 2089262817
+      Plant1_Death_without_shadow_70: 1711745274
+      Plant1_Death_without_shadow_71: -662153084
+      Plant1_Death_without_shadow_72: -669133294
+      Plant1_Death_without_shadow_73: 236213755
+      Plant1_Death_without_shadow_74: 1464152668
+      Plant1_Death_without_shadow_75: 998219901
+      Plant1_Death_without_shadow_76: -1441689937
+      Plant1_Death_without_shadow_77: 948361052
+      Plant1_Death_without_shadow_78: -2135819379
+      Plant1_Death_without_shadow_79: 1832324673
+      Plant1_Death_without_shadow_8: 2044726289
+      Plant1_Death_without_shadow_80: -559087809
+      Plant1_Death_without_shadow_81: 91038943
+      Plant1_Death_without_shadow_82: 1139019599
+      Plant1_Death_without_shadow_83: -1968796280
+      Plant1_Death_without_shadow_84: -1083951140
+      Plant1_Death_without_shadow_85: -1767959938
+      Plant1_Death_without_shadow_86: -1886818845
+      Plant1_Death_without_shadow_87: -1584764268
+      Plant1_Death_without_shadow_88: 2040657978
+      Plant1_Death_without_shadow_89: -1210661708
+      Plant1_Death_without_shadow_9: 1890169624
+      Plant1_Death_without_shadow_90: 327824627
+      Plant1_Death_without_shadow_91: 1553022816
+      Plant1_Death_without_shadow_92: -1216536711
+      Plant1_Death_without_shadow_93: -1514674243
+      Plant1_Death_without_shadow_94: -189366285
+      Plant1_Death_without_shadow_95: 518709981
+      Plant1_Death_without_shadow_96: -2119760552
+      Plant1_Death_without_shadow_97: -1160864481
+      Plant1_Death_without_shadow_98: 110125101
+      Plant1_Death_without_shadow_99: 1564026070
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
